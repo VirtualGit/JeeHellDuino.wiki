@@ -3,7 +3,7 @@
 ## Project Aim
 The aim of this project is to provide a piece of software to allow the use of home-made Arduino-based hardware with the JeeHell A320 software simulation.
 
-**Disclaimer : This project, pages, source code and github repository is not a part of the official JeeHell software.**
+**Disclaimer : This project, pages, source code and github repository is not part of the official JeeHell software.**
 
 ## Presentation
 To come...
